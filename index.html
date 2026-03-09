@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>fb project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="navbar-right">
+            <a href="index.html">
+                <img src="images/logo.png" class="logo">
+            </a>
+            <ul>
+                <li><img src="images/notification.png"></li>
+                <li><img src="images/inbox.png"></li>
+                <li><img src="images/video.png"></li>
+            </ul>
+        </div>
+        <div class="navbar-left">
+            <div class="searchbox">
+                <img src="images/search.png">
+                <input type="text" placeholder="search">
+            </div>
+            <div class="usericon online" onclick="SettingsMenuToggle()">
+                <img src="images/profile-pic.png">
+            </div>
+        </div>
+        
+        
+        <!-- Setting Menu -->
+
+       <div class="settingmenu">
+        
+        <div id="darkbtn">
+            <span> </span>
+        </div>
+        
+        <div class="settinginner">
+          <div class="userprofile">
+                    <img src="images/profile-pic.png">
+                    <div>
+                        <p>John Doe</p>
+                        <a href="profile.html">see your profile</a>
+                    </div>
+            </div>
+            <hr>
+             <div class="userprofile">
+                    <img src="images/feedback.png">
+                    <div>
+                        <p>Give Feedback</p>
+                        <a href="#">Help us to improve new design</a>
+                    </div>
+            </div>
+            <hr>
+            <div class="setingslink">
+                <img src="images/setting.png"class="settingicon">
+                <a href="#">Setting and Privacy <img src="images/arrow.png" width="5px"></a>
+            </div>
+            <div class="setingslink">
+                <img src="images/help.png"class="settingicon">
+                <a href="#">Help and Support <img src="images/arrow.png" width="5px"></a>
+            </div>
+            <div class="setingslink">
+                <img src="images/display.png"class="settingicon">
+                <a href="#">display and Accesibility <img src="images/arrow.png" width="5px"></a>
+            </div>
+            <div class="setingslink">
+                <img src="images/logout.png"class="settingicon">
+                <a href="#">logout<img src="images/arrow.png" width="5px"></a>
+            </div>
+        </div>
+             
+       </div>
+
+    </nav>
+    
+    
+    <!-- container -->
+    <div class="container">
+        <div class="leftbarside">
+            <div class="implinks">
+                <a href="#"><img src="images/news.png">Latest News</a> 
+                <a href="#"><img src="images/friends.png">Friends</a>
+                <a href="#"><img src="images/group.png">Group</a>
+                <a href="#"><img src="images/marketplace.png">Mrket Place</a>
+                <a href="#"><img src="images/watch.png">Watch</a>
+                <a href="#">See More</a>
+            </div>
+            <div class="Shortcuts">
+                <p>Your Shortcuts</p>
+                <a href="#"><img src="images/shortcut-1.png">Web Developers</a>
+                <a href="#"><img src="images/shortcut-2.png">Web Design Course</a>
+                <a href="#"><img src="images/shortcut-3.png">Full Stack Developers</a>
+                <a href="#"><img src="images/shortcut-4.png">Website Experts</a>
+            </div>
+        </div>
+        
+        
+        <div class="mainbar">
+            <div class="storygalery">
+                <div class="story story1">
+                    <img src="images/member-1.png">
+                    <p>Post Story</p>
+                </div>
+            
+            
+                <div class="story story2">
+                    <img src="images/member-2.png">
+                    <p>Neema Asila</p>
+                </div>
+            
+            
+                <div class="story story3">
+                    <img src="images/member-3.png">
+                    <p>Sharon Kamau</p>
+                
+                </div>
+
+                <div class="story story4">
+                    <img src="images/member-4.png">
+                    <p>Kidemu Jau</p>
+                
+                </div>
+
+                
+            
+            </div>
+            
+            
+            
+            <div class="postcontainer">
+                <div class="userprofile">
+                    <img src="images/profile-pic.png">
+                    <div>
+                        <p>John Doe</p>
+                        <small>public <i class="fas fa-caret-down"></i></small>
+                    </div>
+                </div>
+                <div class="postcontainer-input">
+                    <textarea rows="3" placeholder="Whats on yor mind,John?"></textarea>
+                    <div class="add-postinks">
+                        <a href="#"><img src="images/live-video.png">Live Video</a>
+                        <a href="#"><img src="images/photo.png">Photo/Video</a>
+                        <a href="#"><img src="images/feeling.png">Feeling Activity</a>
+                    </div>
+                </div>
+            </div>
+            <div class="postcontainer">
+                <div class="postrow">
+                    <div class="userprofile">
+                        <img src="images/profile-pic.png">
+                        <div>
+                            <p>John Doe</p>
+                            <span>June 13 2025, 11:51 pm</span>
+                        </div>
+                    </div>
+                    <a href=""><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                <p class="posttext">Sbscribe <span>@KK Technologies</span>Youtube channel to watch more videos on 
+                    website development.<a href="#">#KKTechnologies</a>
+                    <a href="#">#YoutubeChannel</a>
+                </p>
+                <img src="images/feed-image-1.png" class="postimg">
+                <div class="postrow">
+                    <div class="activityicons">
+                        <div><img src="images/like.png">120</div>
+                        <div><img src="images/comments.png">50</div>
+                        <div><img src="images/share.png">20</div>
+                    </div>
+                    <div class="postprofileicons">
+                        <img src="images/profile-pic.png"><i class="fas fa-caret-down"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="postcontainer">
+                <div class="postrow">
+                    <div class="userprofile">
+                        <img src="images/profile-pic.png">
+                        <div>
+                            <p>John Doe</p>
+                            <span>June 13 2025, 11:51 pm</span>
+                        </div>
+                    </div>
+                    <a href=""><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                <p class="posttext">Like and share the video with friends, tag<span>@KK Technologies</span>
+                    facebook page on your post.Ask your doubts in the comment section.
+                    <a href="#">#KKTechnologies</a>
+                    <a href="#">#YoutubeChannel</a>
+                </p>
+                <img src="images/feed-image-2.png" class="postimg">
+                <div class="postrow">
+                    <div class="activityicons">
+                        <div><img src="images/like.png">80</div>
+                        <div><img src="images/comments.png">20</div>
+                        <div><img src="images/share.png">10</div>
+                    </div>
+                    <div class="postprofileicons">
+                        <img src="images/profile-pic.png"><i class="fas fa-caret-down"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="postcontainer">
+                <div class="postrow">
+                    <div class="userprofile">
+                        <img src="images/profile-pic.png">
+                        <div>
+                            <p>John Doe</p>
+                            <span>June 13 2025, 11:51 pm</span>
+                        </div>
+                    </div>
+                    <a href=""><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                <p class="posttext">Like and share the video with friends, tag<span>@KK Technologies</span>
+                    facebook page on your post.Ask your doubts in the comment section.
+                    <a href="#">#KKTechnologies</a>
+                    <a href="#">#YoutubeChannel</a>
+                </p>
+                <img src="images/feed-image-3.png" class="postimg">
+                <div class="postrow">
+                    <div class="activityicons">
+                        <div><img src="images/like.png">80</div>
+                        <div><img src="images/comments.png">20</div>
+                        <div><img src="images/share.png">10</div>
+                    </div>
+                    <div class="postprofileicons">
+                        <img src="images/profile-pic.png"><i class="fas fa-caret-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="postcontainer">
+                <div class="postrow">
+                    <div class="userprofile">
+                        <img src="images/profile-pic.png">
+                        <div>
+                            <p>John Doe</p>
+                            <span>June 13 2025, 11:51 pm</span>
+                        </div>
+                    </div>
+                    <a href=""><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                <p class="posttext">Like and share the video with friends, tag<span>@KK Technologies</span>
+                    facebook page on your post.Ask your doubts in the comment section.
+                    <a href="#">#KKTechnologies</a>
+                    <a href="#">#YoutubeChannel</a>
+                </p>
+                <img src="images/feed-image-4.png" class="postimg">
+                <div class="postrow">
+                    <div class="activityicons">
+                        <div><img src="images/like.png">80</div>
+                        <div><img src="images/comments.png">20</div>
+                        <div><img src="images/share.png">10</div>
+                    </div>
+                    <div class="postprofileicons">
+                        <img src="images/profile-pic.png"><i class="fas fa-caret-down"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="postcontainer">
+                <div class="postrow">
+                    <div class="userprofile">
+                        <img src="images/profile-pic.png">
+                        <div>
+                            <p>John Doe</p>
+                            <span>June 13 2025, 11:51 pm</span>
+                        </div>
+                    </div>
+                    <a href=""><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                <p class="posttext">Like and share the video with friends, tag<span>@KK Technologies</span>
+                    facebook page on your post.Ask your doubts in the comment section.
+                    <a href="#">#KKTechnologies</a>
+                    <a href="#">#YoutubeChannel</a>
+                </p>
+                <img src="images/feed-image-5.png" class="postimg">
+                <div class="postrow">
+                    <div class="activityicons">
+                        <div><img src="images/like.png">80</div>
+                        <div><img src="images/comments.png">20</div>
+                        <div><img src="images/share.png">10</div>
+                    </div>
+                    <div class="postprofileicons">
+                        <img src="images/profile-pic.png"><i class="fas fa-caret-down"></i>
+                    </div>
+                </div>
+            </div>
+             <button type="button" class="loadbtn">Load More</button>
+           </div>
+           
+     <!-- Right Sidebar -->
+        <div class="rightbarside">
+            <div class="sidebartitle">
+                <h4>Event</h4>
+                <a href="#">See all</a>
+            </div>
+            <div class="eventsteps">
+                <div class="leftevent">
+                    <h3>18</h3>
+                    <span>March</span>
+                </div>
+                <div class="rightevent">
+                    <h4>Social Media</h4>
+                    <p>KK Tech Park</p>
+                    <a href="#">More Info</a>
+                </div>
+            </div>
+            <div class="sidebartitle">
+                <h4>Event</h4>
+                <a href="#">See all</a>
+            </div>
+            <div class="eventsteps">
+                <div class="leftevent">
+                    <h3>18</h3>
+                    <span>March</span>
+                </div>
+                <div class="rightevent">
+                    <h4>Social Media</h4>
+                    <p>KK Tech Park</p>
+                    <a href="#">More Info</a>
+                </div>        
+            </div>
+            <div class="sidebartitle">
+                <h4>Advertisement</h4>
+                <a href="#">Close</a>
+            </div>
+            <img src="images/advertisement.png" class="sidebaradds">
+            <div class="sidebartitle">
+                <h4>Conversation</h4>
+                <a href="#">Chat</a>
+            </div>
+            <div class="onlinelist">
+                <div class="online">
+                    <img src="images/member-1.png" >
+                </div>
+                <p>Neema Asila</p>
+            </div>
+            <div class="onlinelist">
+                <div class="online">
+                    <img src="images/member-2.png" >
+                </div>
+                <p>Lamine Yamal</p>
+            </div>
+            <div class="onlinelist">
+                <div class="online">
+                    <img src="images/member-3.png" >
+                </div>
+                <p>Sharon Kamau</p>
+            </div>
+        </div>
+    </div>
+        <div class="footer">
+        <p>&copy; 2025 - KK Technologies</p>
+         </div>
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
